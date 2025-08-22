@@ -1,0 +1,8 @@
+[package]
+name = "notify-me"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+lettre = {version = "0.11.18", features = ["builder", "smtp-transport"]}
+
